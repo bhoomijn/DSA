@@ -1,1 +1,32 @@
 
+#include <iostream>
+using namespace std;
+
+// Function to check whether a number is prime
+bool isPrime(int n) {
+    if (n <= 1) {
+        return false;
+    }
+
+    for (int i = 2; i <= n / i; i++) {
+        if (n % i == 0) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+int main() {
+    int n;
+    cin >> n;
+
+    if (isPrime(n)) {
+        cout << "Prime Number" << endl;
+    } else {
+        cout << "Not a Prime Number" << endl;
+    }
+
+    return 0;
+}
+
