@@ -4,6 +4,8 @@
 using namespace std;
 
 // Function to check whether a number is Armstrong
+
+
 bool isArmstrong(int n) {
     if (n < 0) return false;
 
